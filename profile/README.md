@@ -7,6 +7,7 @@ Upstream model releases get you to `http://localhost:8888`. We build and open-so
 - **Hugging Face:** [huggingface.co/FreeholdLabs](https://huggingface.co/FreeholdLabs)
 - **Interactive Tools:**
   - [Served Model Biopsy Leaderboard & Comparator (HF Space)](https://huggingface.co/spaces/FreeholdLabs/model-biopsy-leaderboard)
+  - [Token Smoothness & Prefill-Bomb Oscilloscope (HF Space)](https://huggingface.co/spaces/FreeholdLabs/token-smoothness-scope)
   - [DGX Spark KV-Cache & Memory Fit Calculator (HF Space)](https://huggingface.co/spaces/FreeholdLabs/dgx-spark-kv-calculator)
   - [KV Prefix-Cache Diff Inspector (HF Space)](https://huggingface.co/spaces/FreeholdLabs/kv-cache-diff-inspector)
   - [Air-Gap MCP 3-Lane PII Vault Demo (HF Space)](https://huggingface.co/spaces/FreeholdLabs/pii-vault-demo)
@@ -17,13 +18,14 @@ Upstream model releases get you to `http://localhost:8888`. We build and open-so
 
 | Project | Focus | Status |
 |---|---|---|
-| [`spark-1s-cache-kit`](https://github.com/FreeholdLabs/spark-1s-cache-kit) | Cut 150K-token Open WebUI waits from 64 s → 1.3 s (99%+ KV cache hits) + `earlyoom`-safe HF downloader | **Live (v1.0.0)** |
+| [`spark-1s-cache-kit`](https://github.com/FreeholdLabs/spark-1s-cache-kit) | Cut 150K-token Open WebUI waits from 64 s → 1.3 s (99%+ KV cache hits) + `earlyoom`-safe HF downloader | **Live (v1.0.1)** |
 | [`served-model-biopsy`](https://github.com/FreeholdLabs/served-model-biopsy) | Zero-dependency forensic CLI auditing live OpenAI endpoints across `<think>` loops, cold-vs-warm KV drift, concurrency bleed, JSON/tool survival & false refusals | **Live (v1.0.1)** |
-| [`prompt-cache-xray`](https://github.com/FreeholdLabs/prompt-cache-xray) | Pure Python stdlib proxy + dark-lab paged-attention block ruler & Turn `N-1` vs `N` UTF-8 byte waterfall pinpointing exact KV prefix-cache busts | **Ready (v1.0.0)** |
-| [`spark-preflight`](https://github.com/FreeholdLabs/spark-preflight) | 15-second preflight auditor catching all 7 GB10 silent killers (CX7 13–16 Gbps bug, MTU/RDMA, NCCL TCP fallback, `kho=off`, stuck clocks, PTX JIT & UMA starvation) | **Ready (v1.0.0)** |
-| [`local-offload-mcp`](https://github.com/FreeholdLabs/local-offload-mcp) | Cache-safe MCP server offloading noisy git/log/symbol/test/UI prep to local Metal/CUDA with inline SEP-1865 Quota Shield HUD | **Ready (v1.0.0)** |
-| [`airgap-mcp-bridge`](https://github.com/FreeholdLabs/airgap-mcp-bridge) | Streamable HTTP + stdio MCP proxy with HMAC session pseudonymisation (NHS/NI/Postcode/IBAN/PII), stream rehydration & 3-lane SEP-1865 Vault HUD | **Ready (v1.0.0)** |
-| [`sealed-agent-hub`](https://github.com/FreeholdLabs/sealed-agent-hub) | Mount-free zero-trust multi-agent VM appliance with 3-door `nftables` egress lockdown, host key forwarder & Seen-First provenance web gateway | **Ready (v0.1.0-alpha)** |
+| [`prompt-cache-xray`](https://github.com/FreeholdLabs/prompt-cache-xray) | Pure Python stdlib proxy + dark-lab paged-attention block ruler & Turn `N-1` vs `N` UTF-8 byte waterfall pinpointing exact KV prefix-cache busts | **Live (v1.0.0)** |
+| [`spark-preflight`](https://github.com/FreeholdLabs/spark-preflight) | 15-second preflight auditor catching all 7 GB10 silent killers (CX7 13–16 Gbps bug, MTU/RDMA, NCCL TCP fallback, `kho=off`, stuck clocks, PTX JIT & UMA starvation) | **Live (v1.0.0)** |
+| [`local-offload-mcp`](https://github.com/FreeholdLabs/local-offload-mcp) | Cache-safe MCP server offloading noisy git/log/symbol/test/UI prep to local Metal/CUDA with inline SEP-1865 Quota Shield HUD | **Live (v1.0.0)** |
+| [`airgap-mcp-bridge`](https://github.com/FreeholdLabs/airgap-mcp-bridge) | Streamable HTTP + stdio MCP proxy with HMAC session pseudonymisation (NHS/NI/Postcode/IBAN/PII), stream rehydration & 3-lane SEP-1865 Vault HUD | **Live (v1.0.0)** |
+| [`sealed-agent-hub`](https://github.com/FreeholdLabs/sealed-agent-hub) | Mount-free zero-trust multi-agent VM appliance with 3-door `nftables` egress lockdown, host key forwarder & Seen-First provenance web gateway | **Live (v0.1.0-alpha)** |
+| [`stream-jitter-scope`](https://github.com/FreeholdLabs/stream-jitter-scope) | Zero-dependency SSE multi-stream inter-token jitter, mid-decode prefill-bomb stall & real-time voice-cadence oscilloscope | **Ready (v1.0.0)** |
 | `abliteration-tax-bench` | Paired Stock vs. Uncensored / `DERISKED` live serving biopsies across 2× DGX Spark GB10 and Apple Silicon | Scheduled |
 | `sovereign-lockdown-kit` | Reversible Docker `DOCKER-USER` UFW-bypass lockdown, vLLM/SGLang `cache_salt` isolation check, MCP config scanner & Zero-Cloud Proof Report | Scheduled |
 | `lan-mesh-router` | Zero-LiteLLM FastAPI router for mixed CUDA `sm_121` + Apple Silicon Metal with KV-prefix session affinity & 98 °C thermal/lease failover | Scheduled |
