@@ -25,7 +25,7 @@ Upstream model releases get you to `http://localhost:8888`. We build and open-so
 | [`local-offload-mcp`](https://github.com/FreeholdLabs/local-offload-mcp) | Cache-safe MCP server offloading noisy git/log/symbol/test/UI prep to local Metal/CUDA with inline SEP-1865 Quota Shield HUD | **Live (v1.0.0)** |
 | [`airgap-mcp-bridge`](https://github.com/FreeholdLabs/airgap-mcp-bridge) | Streamable HTTP + stdio MCP proxy with HMAC session pseudonymisation (NHS/NI/Postcode/IBAN/PII), stream rehydration & 3-lane SEP-1865 Vault HUD | **Live (v1.0.0)** |
 | [`sealed-agent-hub`](https://github.com/FreeholdLabs/sealed-agent-hub) | Mount-free zero-trust multi-agent VM appliance with 3-door `nftables` egress lockdown, host key forwarder & Seen-First provenance web gateway | **Live (v0.1.0-alpha)** |
-| [`stream-jitter-scope`](https://github.com/FreeholdLabs/stream-jitter-scope) | Zero-dependency SSE multi-stream inter-token jitter, mid-decode prefill-bomb stall & real-time voice-cadence oscilloscope | **Ready (v1.0.0)** |
+| [`stream-jitter-scope`](https://github.com/FreeholdLabs/stream-jitter-scope) | Zero-dependency SSE multi-stream inter-token jitter, mid-decode prefill-bomb stall & real-time voice-cadence oscilloscope | **Live (v1.0.0)** |
 | `abliteration-tax-bench` | Paired Stock vs. Uncensored / `DERISKED` live serving biopsies across 2× DGX Spark GB10 and Apple Silicon | Scheduled |
 | `sovereign-lockdown-kit` | Reversible Docker `DOCKER-USER` UFW-bypass lockdown, vLLM/SGLang `cache_salt` isolation check, MCP config scanner & Zero-Cloud Proof Report | Scheduled |
 | `lan-mesh-router` | Zero-LiteLLM FastAPI router for mixed CUDA `sm_121` + Apple Silicon Metal with KV-prefix session affinity & 98 °C thermal/lease failover | Scheduled |
